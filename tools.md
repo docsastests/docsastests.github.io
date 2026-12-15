@@ -14,6 +14,7 @@ These tools actively run tests and validate assertions made in those tests.
 * [Doc Detective](https://doc-detective.com/): A Docs as Tests toolkit that parses docs and runs tests (like stepping through procedures) against UIs and APIs. Supports individuals and teams.
 * [doctest](https://docs.python.org/3/library/doctest.html) (Python): A tool that extracts code snippets from Python code comments and runs them to verify they execute.
 * [LinkChecker](https://wummel.github.io/linkchecker/): A tool that checks the validity of links in docs. It's useful for ensuring that all hyperlinks in the docs are working and lead to the correct destination.
+* [Akii Broken Links Auditor](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/broken-links/SKILL.md): A free, MIT-licensed Claude Code skill that checks links in local Markdown, MDX and HTML documentation or on a single live page.
 * [Cypress](https://www.cypress.io/): An engineering-focused web automation and component testing tool that can also be used to ensure that docs correctly guide users through interfaces.
 * [Playwright](https://playwright.dev/): An engineering-focused web automation tool that can also be used to ensure that docs correctly guide users through interfaces.
 * [Selenium](https://www.selenium.dev/): An engineering-focused web automation tool that can also be used to ensure that docs correctly guide users through interfaces.
